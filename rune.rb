@@ -5,21 +5,21 @@
 class Rune < Formula
   desc "AI-powered Git commit message generator"
   homepage "https://github.com/sidkhuntia/rune"
-  version "2.1.0"
+  version "2.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sidkhuntia/rune/releases/download/v2.1.0/rune-darwin-amd64.tar.gz"
-      sha256 "09f7dd2a54e14d3922552a0795f9281d7643c216d411ef3c4810d981812708c3"
+      url "https://github.com/sidkhuntia/rune/releases/download/v2.2.0/rune-darwin-amd64.tar.gz"
+      sha256 "1800e2b1f2a605001ebfcf4d56a2b9ea9f5223b8c1e70dc4f0e1f36b7925a08e"
 
       def install
         bin.install "rune"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sidkhuntia/rune/releases/download/v2.1.0/rune-darwin-arm64.tar.gz"
-      sha256 "ed149ce3ca8347d310000b46b90068a920cf7697fb148ca5b14a33c7222f58e2"
+      url "https://github.com/sidkhuntia/rune/releases/download/v2.2.0/rune-darwin-arm64.tar.gz"
+      sha256 "4f456ef90ce94efc06554c3c28dcac73309228949c9a6f5d7c6f4104279b7f9e"
 
       def install
         bin.install "rune"
@@ -29,15 +29,15 @@ class Rune < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sidkhuntia/rune/releases/download/v2.1.0/rune-linux-amd64.tar.gz"
-      sha256 "e0ef9ac9ee8d75bc9681886c16c71479f094d83f09eae38bca73bcda4e8f5174"
+      url "https://github.com/sidkhuntia/rune/releases/download/v2.2.0/rune-linux-amd64.tar.gz"
+      sha256 "cf175b57dc84e00b6346ebfbc15542017cad8c7459d04fbfab7eac9b6e918b8e"
       def install
         bin.install "rune"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sidkhuntia/rune/releases/download/v2.1.0/rune-linux-arm64.tar.gz"
-      sha256 "926810a2e5ba7157088e885a17f64509f7184d2fdca78c68565238ebdf3365ea"
+      url "https://github.com/sidkhuntia/rune/releases/download/v2.2.0/rune-linux-arm64.tar.gz"
+      sha256 "771b70c6c1b3ad94aef1acd1b895c2d79df1aec2a1864dba77d267609b0093ca"
       def install
         bin.install "rune"
       end
