@@ -5,20 +5,20 @@
 class EchoDesk < Formula
   desc "Local-first proof desk for reviewing code written by coding agents"
   homepage "https://github.com/sidkhuntia/echo"
-  version "0.11.1"
+  version "0.12.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sidkhuntia/echo/releases/download/v0.11.1/echo-desk_0.11.1_darwin_amd64.tar.gz"
-      sha256 "8a39f3d728db13a42270506946886ff711afd15e72595a99e1d4acb52231d8fc"
+      url "https://github.com/sidkhuntia/echo/releases/download/v0.12.0/echo-desk_0.12.0_darwin_amd64.tar.gz"
+      sha256 "9bbeaead80e38517a370e38206979f781f9157ae622c36fffb8a2ee273aa2005"
 
       define_method(:install) do
         bin.install "echo-desk"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sidkhuntia/echo/releases/download/v0.11.1/echo-desk_0.11.1_darwin_arm64.tar.gz"
-      sha256 "60c409b6e48d9f27b87b6b437ce002e038ec9cf651ee5e694627670f4d9677e9"
+      url "https://github.com/sidkhuntia/echo/releases/download/v0.12.0/echo-desk_0.12.0_darwin_arm64.tar.gz"
+      sha256 "d82d7c0f78b7c7935bbc682cefa1f044bbca4e460c3ef92b45f69aee2fbb3f93"
 
       define_method(:install) do
         bin.install "echo-desk"
@@ -28,15 +28,15 @@ class EchoDesk < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sidkhuntia/echo/releases/download/v0.11.1/echo-desk_0.11.1_linux_amd64.tar.gz"
-      sha256 "0495e8c680526b2215c4c7f384c252bce01cbba83022250cc0cb65bdd450b90a"
+      url "https://github.com/sidkhuntia/echo/releases/download/v0.12.0/echo-desk_0.12.0_linux_amd64.tar.gz"
+      sha256 "cff03a79dc14dd2a9843596b13c84133eb482525516fedc7576feddb572849b6"
       define_method(:install) do
         bin.install "echo-desk"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sidkhuntia/echo/releases/download/v0.11.1/echo-desk_0.11.1_linux_arm64.tar.gz"
-      sha256 "7c4f4dfa33d47718e4d61bbe19c806bdb6cab3dde034f68670dcb177fbd8ff0e"
+      url "https://github.com/sidkhuntia/echo/releases/download/v0.12.0/echo-desk_0.12.0_linux_arm64.tar.gz"
+      sha256 "d83dc645fe218bfb3bb1332f1cf344df7df9c57efe5a40f554a09e50b01c0ac2"
       define_method(:install) do
         bin.install "echo-desk"
       end
